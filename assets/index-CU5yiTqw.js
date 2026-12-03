@@ -1,4 +1,0 @@
-import{n as e,t}from"./ui-CRB7Xh-p.js";var n=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`),r=e=>{try{return localStorage.getItem(`tdp:done:`+e)===`1`}catch{return!1}},i=e=>{let i=e.kind===`tuto`?`tuto.html`:`exercice.html`,a=r(e.id)?`<span class="ok">✓ ${n(t.home.done)}</span>`:``;return`<li><a class="card" href="${i}?id=${encodeURIComponent(e.id)}"><span class="k">${n(e.kicker)}${a}</span><span class="t">${n(e.title)}</span>${t.kindHelp[e.kind]?`<span class="h">${n(t.kindHelp[e.kind])}</span>`:``}</a></li>`};document.querySelector(`#app`).innerHTML=`
-  <h1>${n(t.home.title)}</h1>
-  <p class="intro">${n(t.home.intro)}</p>
-  ${e.map(e=>`<h2>${e.n?`<span class="n">${e.n}</span>`:``}${n(e.title)}</h2><ul class="cards">${e.items.map(i).join(``)}</ul>`).join(``)}`;

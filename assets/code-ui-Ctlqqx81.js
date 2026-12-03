@@ -1,0 +1,7 @@
+import{o as e}from"./code-BPyRI6AM.js";import{v as t}from"./tracker-CoH8vi8s.js";var n=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/"/g,`&quot;`);function r(r,i,{compact:a=!1}={}){return`<div class="cd${a?` compact`:``}" data-code="${n(r)}">
+    ${a?``:`<div class="cd-label">${n(t.codeTitle)}</div>`}
+    <div class="cd-code">${n(e(r))}</div>
+    ${a?``:`<p class="cd-note">${n(t.codeNote)}</p>`}
+    ${i?`<a class="cd-send" href="${n(i)}" target="_blank" rel="noopener">${n(t.send)}</a>${a?``:`<p class="cd-help">${n(t.sendHelp)}</p>`}`:`<p class="cd-help">${n(t.noForm)}</p>`}
+    <button type="button" class="cd-copy">${n(t.copy)}</button>
+  </div>`}function i(n){n.querySelectorAll(`.cd`).forEach(n=>{let r=n.querySelector(`.cd-copy`);r&&!r.dataset.bound&&(r.dataset.bound=`1`,r.addEventListener(`click`,async()=>{try{await navigator.clipboard.writeText(e(n.dataset.code)),r.textContent=t.copied}catch{let e=document.createRange();e.selectNodeContents(n.querySelector(`.cd-code`)),getSelection().removeAllRanges(),getSelection().addRange(e)}}));let i=n.querySelector(`.cd-send`);i&&!i.dataset.bound&&(i.dataset.bound=`1`,i.addEventListener(`click`,()=>{let e=n.querySelector(`.cd-help`);e&&(e.textContent=t.sent)}))})}export{r as n,i as t};
