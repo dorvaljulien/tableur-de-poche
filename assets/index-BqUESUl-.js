@@ -1,5 +1,0 @@
-import{d as e,f as t,p as n}from"./code-CzgHVwyj.js";/* empty css             *//* empty css                 */import{a as r,f as i}from"./sequence-wgZzn8hN.js";var a=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`),o=e=>{try{return localStorage.getItem(`tdp:done:`+e)===`1`}catch{return!1}},s=e=>{let t=e.kind===`tuto`?`tuto.html`:`exercice.html`,n=o(e.id)?`<span class="ok">✓ ${a(i.home.done)}</span>`:``;return`<li><a class="card" href="${t}?id=${encodeURIComponent(e.id)}"><span class="k">${a(e.kicker)}${n}</span><span class="t">${a(e.title)}</span>${i.kindHelp[e.kind]?`<span class="h">${a(i.kindHelp[e.kind])}</span>`:``}</a></li>`},c=r(),l=c&&e.find(e=>e.id===c),u=l?`<a class="go" href="sequence.html?seq=${encodeURIComponent(l.id)}">${a(t.resumeSeq)}<small>${a(l.title)}</small></a>`:``;document.querySelector(`#app`).innerHTML=`
-  ${u}
-  <h1>${a(i.home.title)}</h1>
-  <p class="intro">${a(i.home.intro)}</p>
-  ${n.map(e=>`<h2>${e.n?`<span class="n">${e.n}</span>`:``}${a(e.title)}</h2><ul class="cards">${e.items.map(s).join(``)}</ul>`).join(``)}`;
