@@ -1,4 +1,4 @@
-import{c as e,f as t}from"./code-BUroUEEA.js";var n=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/"/g,`&quot;`),r=(e,r)=>`${r>1?`<p class="cd-count">${n(t.ready(r))}</p>`:``}<a class="cd-send" href="${n(e)}">${n(t.send)}</a><p class="cd-help">${n(t.sendHelp)}</p>`;function i(i,a,{compact:o=!1,count:s=1}={}){return`<div class="cd${o?` compact`:``}" data-code="${n(i)}">
+import{c as e,f as t}from"./code-CbJ19Qrr.js";var n=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/"/g,`&quot;`),r=(e,r)=>`${r>1?`<p class="cd-count">${n(t.ready(r))}</p>`:``}<a class="cd-send" href="${n(e)}">${n(t.send)}</a><p class="cd-help">${n(t.sendHelp)}</p>`;function i(i,a,{compact:o=!1,count:s=1}={}){return`<div class="cd${o?` compact`:``}" data-code="${n(i)}">
     ${o?``:`<div class="cd-label">${n(t.codeTitle)}</div>`}
     <div class="cd-code">${n(e(i))}</div>
     ${o?``:a?`<p class="cd-note">${n(t.codeNote)}</p>${r(a,s)}`:`<p class="cd-help">${n(t.noForm)}</p>`}
