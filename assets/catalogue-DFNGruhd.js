@@ -1,0 +1,5 @@
+import{C as e,o as t,w as n}from"./sequence-CXKkEbjd.js";/* empty css              *//* empty css             */import{t as r}from"./ui-DbyrOqO_.js";var i=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`),a=e=>{try{return localStorage.getItem(`tdp:done:`+e)===`1`}catch{return!1}},o=e=>{let t=e.kind===`tuto`?`tuto.html`:`exercice.html`,n=a(e.id)?`<span class="ok">✓ ${i(r.home.done)}</span>`:``;return`<li><a class="card" href="${t}?id=${encodeURIComponent(e.id)}"><span class="k">${i(e.kicker)}${n}</span><span class="t">${i(e.title)}</span>${r.kindHelp[e.kind]?`<span class="h">${i(r.kindHelp[e.kind])}</span>`:``}</a></li>`},s=t(),c=s?`<a class="go" href="./?${s.key}">${i(e.resumeSeq)}<small>${i(s.title)}</small></a>`:``;document.querySelector(`#app`).innerHTML=`
+  ${c}
+  <h1>${i(r.home.title)}</h1>
+  <p class="intro">${i(r.home.intro)}</p>
+  ${n.map(e=>`<h2>${e.n?`<span class="n">${e.n}</span>`:``}${i(e.title)}</h2><ul class="cards">${e.items.map(o).join(``)}</ul>`).join(``)}`;
