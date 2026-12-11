@@ -1,4 +1,4 @@
-import{C as e,x as t}from"./sequence-CXKkEbjd.js";var n=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/"/g,`&quot;`),r=(t,r)=>`${r>1?`<p class="cd-count">${n(e.ready(r))}</p>`:``}<a class="cd-send" href="${n(t)}">${n(e.send)}</a><p class="cd-help">${n(e.sendHelp)}</p>`;function i(i,a,{compact:o=!1,count:s=1}={}){return`<div class="cd${o?` compact`:``}" data-code="${n(i)}">
+import{C as e,x as t}from"./sequence-LTGsNh2_.js";var n=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/"/g,`&quot;`),r=(t,r)=>`${r>1?`<p class="cd-count">${n(e.ready(r))}</p>`:``}<a class="cd-send" href="${n(t)}">${n(e.send)}</a><p class="cd-help">${n(e.sendHelp)}</p>`;function i(i,a,{compact:o=!1,count:s=1}={}){return`<div class="cd${o?` compact`:``}" data-code="${n(i)}">
     ${o?``:`<div class="cd-label">${n(e.codeTitle)}</div>`}
     <div class="cd-code">${n(t(i))}</div>
     ${o?``:a?`<p class="cd-note">${n(e.codeNote)}</p>${r(a,s)}`:`<p class="cd-help">${n(e.noForm)}</p>`}
