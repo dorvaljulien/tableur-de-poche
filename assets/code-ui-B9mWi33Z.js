@@ -1,0 +1,6 @@
+import{C as e,x as t}from"./sequence-C4m4D51e.js";var n=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/"/g,`&quot;`),r=(t,r)=>`${r>1?`<p class="cd-count">${n(e.ready(r))}</p>`:``}<a class="cd-send" href="${n(t)}">${n(e.send)}</a><p class="cd-help">${n(e.sendHelp)}</p>`;function i(i,a,{compact:o=!1,count:s=1}={}){return`<div class="cd${o?` compact`:``}" data-code="${n(i)}">
+    ${o?``:`<div class="cd-label">${n(e.codeTitle)}</div>`}
+    <div class="cd-code">${n(t(i))}</div>
+    ${o?``:a?`<p class="cd-note">${n(e.codeNote)}</p>${r(a,s)}`:`<p class="cd-help">${n(e.noForm)}</p>`}
+    <button type="button" class="cd-copy">${n(e.copy)}</button>
+  </div>`}var a=(t,i)=>`<div class="cd send-only"><div class="cd-label">${n(e.sendTitle)}</div>${r(t,i)}</div>`;function o(n){n.querySelectorAll(`.cd[data-code]`).forEach(n=>{let r=n.querySelector(`.cd-copy`);r&&!r.dataset.bound&&(r.dataset.bound=`1`,r.addEventListener(`click`,async()=>{try{await navigator.clipboard.writeText(t(n.dataset.code)),r.textContent=e.copied}catch{let e=document.createRange();e.selectNodeContents(n.querySelector(`.cd-code`)),getSelection().removeAllRanges(),getSelection().addRange(e)}}))})}export{i as n,a as r,o as t};

@@ -1,6 +1,0 @@
-import{c as e,f as t}from"./code-CXZpHH5Q.js";var n=e=>String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/"/g,`&quot;`),r=(e,r)=>`${r>1?`<p class="cd-count">${n(t.ready(r))}</p>`:``}<a class="cd-send" href="${n(e)}">${n(t.send)}</a><p class="cd-help">${n(t.sendHelp)}</p>`;function i(i,a,{compact:o=!1,count:s=1}={}){return`<div class="cd${o?` compact`:``}" data-code="${n(i)}">
-    ${o?``:`<div class="cd-label">${n(t.codeTitle)}</div>`}
-    <div class="cd-code">${n(e(i))}</div>
-    ${o?``:a?`<p class="cd-note">${n(t.codeNote)}</p>${r(a,s)}`:`<p class="cd-help">${n(t.noForm)}</p>`}
-    <button type="button" class="cd-copy">${n(t.copy)}</button>
-  </div>`}var a=(e,i)=>`<div class="cd send-only"><div class="cd-label">${n(t.sendTitle)}</div>${r(e,i)}</div>`;function o(n){n.querySelectorAll(`.cd[data-code]`).forEach(n=>{let r=n.querySelector(`.cd-copy`);r&&!r.dataset.bound&&(r.dataset.bound=`1`,r.addEventListener(`click`,async()=>{try{await navigator.clipboard.writeText(e(n.dataset.code)),r.textContent=t.copied}catch{let e=document.createRange();e.selectNodeContents(n.querySelector(`.cd-code`)),getSelection().removeAllRanges(),getSelection().addRange(e)}}))})}export{i as n,a as r,o as t};
