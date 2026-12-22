@@ -1,0 +1,1 @@
+var e={id:`46-sparkline/04-defi-sparkline`,kind:`defi`,kicker:`DÉFI`,title:`Défi : la tendance de chaque ligne`,generator:`spark`,help:!1,rows:5};export{e as default};

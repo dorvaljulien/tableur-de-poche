@@ -1,0 +1,1 @@
+var e={id:`17-part-pourcentage/04-defi-part`,kind:`defi`,kicker:`DÉFI`,title:`Défi : la part de chacun`,generator:`share`,help:!1,quiz:!0,rows:6};export{e as default};

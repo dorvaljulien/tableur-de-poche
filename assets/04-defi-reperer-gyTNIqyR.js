@@ -1,0 +1,1 @@
+var e={id:`01-se-reperer/04-defi-reperer`,kind:`defi`,kicker:`DÉFI`,title:`Défi : trouve la bonne cellule`,generator:`locate`,help:!1,ask:[`content`,`address`,`name`,`column`,`bar`,`range`,`swap`,`data`]};export{e as default};

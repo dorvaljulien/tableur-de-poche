@@ -1,0 +1,1 @@
+var e={id:`02-saisir/04-defi-saisir`,kind:`defi`,kicker:`DÉFI`,title:`Défi : une feuille sans aucune faute`,generator:`entry`,help:!1,fill:3,given:3,faults:4};export{e as default};

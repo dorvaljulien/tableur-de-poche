@@ -1,0 +1,1 @@
+var e={id:`34-titres-axes/04-defi-titres-axes`,kind:`defi`,kicker:`DÉFI`,title:`Défi : un graphique qui se comprend seul`,generator:`axes`,help:!1,rows:6};export{e as default};

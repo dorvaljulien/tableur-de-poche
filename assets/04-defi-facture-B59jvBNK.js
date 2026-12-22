@@ -1,0 +1,1 @@
+var e={id:`32-facture/04-defi-facture`,kind:`defi`,kicker:`GRAND DÉFI`,title:`Grand défi\xA0: une vraie facture`,generator:`facture`,help:!1,rows:5,discount:!0,minutes:10};export{e as default};

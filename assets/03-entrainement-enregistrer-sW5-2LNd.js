@@ -1,0 +1,1 @@
+var e={id:`41-enregistrer/03-entrainement-enregistrer`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement\xA0: le bon fichier pour chacun`,generator:`save`,help:!0,live:!0};export{e as default};

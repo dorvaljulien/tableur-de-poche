@@ -1,0 +1,1 @@
+var e={id:`35-deux-axes/04-defi-deux-axes`,kind:`defi`,kicker:`DÉFI`,title:`Défi : un graphique à deux axes`,generator:`combo`,help:!1,rows:8};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`27-mise-en-forme/03-entrainement-mise-en-forme`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : encadrer, titrer`,generator:`layout`,help:!0,live:!0,rows:5,want:[`borders`,`bold`,`center`,`fill`]};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`47-carte/04-defi-carte`,kind:`defi`,kicker:`DÉFI`,title:`Défi\xA0: la carte qui compare`,generator:`map`,help:!1,dom:!0};export{e as default};

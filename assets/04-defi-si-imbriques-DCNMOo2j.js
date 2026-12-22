@@ -1,0 +1,1 @@
+var e={id:`25-si-imbriques/04-defi-si-imbriques`,kind:`defi`,kicker:`DÉFI`,title:`Défi : trois réponses possibles`,generator:`nestedif`,help:!1,rows:7};export{e as default};

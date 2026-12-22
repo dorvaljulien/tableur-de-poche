@@ -1,0 +1,1 @@
+var e={id:`44-faire-ressortir/03-entrainement-faire-ressortir`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement\xA0: la règle qui colorie`,generator:`condfmt`,help:!0,live:!0,rows:10};export{e as default};

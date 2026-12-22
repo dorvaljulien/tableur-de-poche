@@ -1,0 +1,1 @@
+var e={id:`50-references-mixtes/03-entrainement-references-mixtes`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : un tableau à double entrée`,generator:`mixed`,help:!0,live:!0,rows:4,cols:2};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`36-nuage/04-defi-nuage`,kind:`defi`,kicker:`DÉFI`,title:`Défi : deux mesures sont-elles liées ?`,generator:`cloud`,help:!1,rows:10};export{e as default};

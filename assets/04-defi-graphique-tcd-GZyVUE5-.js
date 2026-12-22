@@ -1,0 +1,1 @@
+var e={id:`48-graphique-tcd/04-defi-graphique-tcd`,kind:`defi`,kicker:`DÉFI`,title:`Défi : du relevé au graphique croisé`,generator:`pivotchart`,help:!1};export{e as default};

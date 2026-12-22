@@ -1,0 +1,1 @@
+var e={id:`02-saisir/03-entrainement-saisir`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : recopie et corrige`,generator:`entry`,help:!0,live:!0,fill:2,given:3,faults:3};export{e as default};

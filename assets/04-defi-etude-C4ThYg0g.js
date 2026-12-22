@@ -1,0 +1,1 @@
+var e={id:`33-etude/04-defi-etude`,kind:`defi`,kicker:`GRAND DÉFI`,title:`Grand défi : une étude comme au CCF`,generator:`etude`,help:!1,counts:[11,8,6,5],minutes:15};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`20-moyenne-min-max/03-entrainement-stats`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : moyenne, minimum, maximum`,generator:`total`,stats:[`MOYENNE`,`MIN`,`MAX`],help:!0,live:!0,rows:5,cols:2};export{e as default};

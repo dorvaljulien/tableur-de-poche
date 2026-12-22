@@ -1,0 +1,1 @@
+var e={id:`31-budget/03-entrainement-budget`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement\xA0: le budget, étape par étape`,generator:`budget`,help:!0,live:!0,rows:4,minutes:6};export{e as default};

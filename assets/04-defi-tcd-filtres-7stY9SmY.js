@@ -1,0 +1,1 @@
+var e={id:`52-tcd-filtres/04-defi-tcd-filtres`,kind:`defi`,kicker:`DÉFI`,title:`Défi : le champ Filtres`,generator:`pivot`,help:!1,rows:30,asks:[`filter`]};export{e as default};

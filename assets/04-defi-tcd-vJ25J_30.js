@@ -1,0 +1,1 @@
+var e={id:`13-tcd/04-defi-tcd`,kind:`defi`,kicker:`DÉFI`,title:`Défi : un tableau croisé dynamique`,generator:`pivot`,help:!1,rows:30,asks:[`sum`]};export{e as default};

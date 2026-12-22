@@ -1,0 +1,1 @@
+var e={id:`36-nuage/03-entrainement-nuage`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : un nuage de points et sa droite`,generator:`cloud`,help:!0,live:!0,rows:8};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`34-titres-axes/03-entrainement-titres-axes`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : nommer le graphique et ses axes`,generator:`axes`,help:!0,live:!0,rows:5};export{e as default};

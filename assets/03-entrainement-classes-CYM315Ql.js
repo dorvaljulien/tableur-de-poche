@@ -1,0 +1,1 @@
+var e={id:`43-classes/03-entrainement-classes`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : regrouper en classes`,generator:`classes`,help:!0,live:!0,values:20,classes:4};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`29-filtrer/04-defi-filtrer`,kind:`defi`,kicker:`DÉFI`,title:`Défi : trier et filtrer`,generator:`filter`,help:!1,rows:10,filters:`two`};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`22-arrondi/04-defi-arrondi`,kind:`defi`,kicker:`DÉFI`,title:`Défi : arrondir au bon rang`,generator:`round`,help:!1,rows:4,second:!0};export{e as default};

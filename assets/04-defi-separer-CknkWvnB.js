@@ -1,0 +1,1 @@
+var e={id:`40-separer/04-defi-separer`,kind:`defi`,kicker:`DÉFI`,title:`Défi\xA0: séparer sans rien abîmer`,generator:`convert`,help:!1,rows:6,beside:!0,signs:[`;`,`,`,`/`,`|`]};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`06-dollar/03-entrainement-dollar`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : figer avec le $`,generator:`dollar`,help:!0,live:!0,rows:4};export{e as default};

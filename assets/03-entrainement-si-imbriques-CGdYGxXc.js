@@ -1,0 +1,1 @@
+var e={id:`25-si-imbriques/03-entrainement-si-imbriques`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : un SI dans un SI`,generator:`nestedif`,help:!0,live:!0,rows:5};export{e as default};

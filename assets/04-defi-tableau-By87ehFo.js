@@ -1,0 +1,1 @@
+var e={id:`12-tableau/04-defi-tableau`,kind:`defi`,kicker:`DÉFI`,title:`Défi\xA0: un tableau et ses totaux`,generator:`tableau`,help:!1,rows:6,second:!0,hand:!0,unchecked:!0};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`28-dates/04-defi-dates`,kind:`defi`,kicker:`DÉFI`,title:`Défi : durées et échéances`,generator:`dates`,help:!1,rows:4,traps:2,reading:!0};export{e as default};

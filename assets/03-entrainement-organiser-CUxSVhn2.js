@@ -1,0 +1,1 @@
+var e={id:`38-organiser/03-entrainement-organiser`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : un tableau à remettre en ordre`,generator:`organise`,help:!0,live:!0};export{e as default};

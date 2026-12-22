@@ -1,0 +1,1 @@
+var e={id:`42-nb-si-ens/03-entrainement-nb-si-ens`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement\xA0: deux critères`,generator:`countifs`,help:!0,live:!0,rows:8};export{e as default};

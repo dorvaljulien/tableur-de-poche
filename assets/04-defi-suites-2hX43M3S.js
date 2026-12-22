@@ -1,0 +1,1 @@
+var e={id:`49-suites/04-defi-suites`,kind:`defi`,kicker:`DÉFI`,title:`Défi : comparer deux suites`,generator:`suites`,help:!1,ranks:8,reading:!0};export{e as default};

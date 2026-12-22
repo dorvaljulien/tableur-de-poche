@@ -1,0 +1,1 @@
+var e={id:`15-series/04-defi-series`,kind:`defi`,kicker:`DÉFI`,title:`Défi : le planning complet`,generator:`series`,help:!1,rows:10,num:!0};export{e as default};

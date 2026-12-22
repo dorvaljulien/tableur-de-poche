@@ -1,0 +1,1 @@
+var e={id:`37-nb-nbval/03-entrainement-compter`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : compter avec NBVAL et NB`,generator:`count`,help:!0,live:!0,rows:6,cols:2};export{e as default};

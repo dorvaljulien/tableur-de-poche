@@ -1,0 +1,1 @@
+var e={id:`06-dollar/04-defi-dollar`,kind:`defi`,kicker:`DÉFI`,title:`Défi : une case pour toutes les lignes`,generator:`dollar`,help:!1,quiz:!0,rows:6};export{e as default};

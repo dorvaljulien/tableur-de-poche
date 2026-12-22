@@ -1,0 +1,1 @@
+var e={id:`15-series/03-entrainement-series`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : remplir un planning`,generator:`series`,help:!0,live:!0,rows:5,num:!0};export{e as default};

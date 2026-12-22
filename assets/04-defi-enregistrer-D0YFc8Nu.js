@@ -1,0 +1,1 @@
+var e={id:`41-enregistrer/04-defi-enregistrer`,kind:`defi`,kicker:`DÉFI`,title:`Défi\xA0: trois demandes, trois fichiers`,generator:`save`,help:!1};export{e as default};

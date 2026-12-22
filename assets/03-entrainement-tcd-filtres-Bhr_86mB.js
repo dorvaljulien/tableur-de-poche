@@ -1,0 +1,1 @@
+var e={id:`52-tcd-filtres/03-entrainement-tcd-filtres`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : le champ Filtres`,generator:`pivot`,help:!0,live:!0,rows:24,asks:[`filter`]};export{e as default};

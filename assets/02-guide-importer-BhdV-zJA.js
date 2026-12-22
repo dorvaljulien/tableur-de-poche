@@ -1,0 +1,10 @@
+import{t as e}from"./import-DVGrUuhd.js";var t={id:`10-import-csv/02-guide-importer`,kind:`guide`,kicker:`GUIDÉ`,title:`Exercice guidé : importer un CSV`,statement:`Importe les ventes de la cafétéria, enregistrées dans le fichier ventes_cafe.csv.`,start:`A1`,ribbon:e,edit:!1,files:[{name:`inscriptions_club.csv`,type:`csv`,text:`Nom;Sport;Âge
+Lina;Foot;15
+Yanis;Judo;16
+Inès;Basket;15`,detect:`;`},{name:`releve_meteo.txt`,type:`txt`,text:`Relevé du 2 septembre : 18 °C, pas de pluie.`,detect:`;`},{name:`ventes_cafe.csv`,type:`csv`,text:`Date;Produit;Quantité;Prix unitaire
+02/09/2026;Café;14;1,20
+02/09/2026;Thé;6;1,50
+02/09/2026;Chocolat;9;1,80
+03/09/2026;Café;17;1,20
+03/09/2026;Croissant;11;1,10
+03/09/2026;Thé;4;1,50`,detect:`,`}],sheet:{cols:5,rows:12,widths:{A:96,B:84,C:76,D:76},cells:{}},steps:[{say:`Touche l’onglet **Données**.`,sayPc:`Clique sur l’onglet **Données**.`,target:`tab:donnees`},{say:`Touche **À partir d’un fichier texte/CSV**.`,sayPc:`Clique sur **À partir d’un fichier texte/CSV**.`,target:`cmd:csv`},{say:`Touche le fichier **ventes_cafe.csv**.`,sayPc:`Clique sur le fichier **ventes_cafe.csv**.`,target:`dlg:file:ventes_cafe.csv`},{say:`Touche **Ouvrir**.`,sayPc:`Clique sur **Ouvrir**.`,target:`dlg:ouvrir`},{say:`Regarde l’aperçu : avec **Virgule**, les colonnes sont mélangées (1,20 est coupé en deux).`,target:`seen`},{say:`Dans **Délimiteur**, choisis **Point-virgule**.`,target:`dlg:delim`,want:`;`,wrong:`Ce fichier sépare ses colonnes par des points-virgules : choisis Point-virgule dans Délimiteur.`},{say:`Date, Produit, Quantité, Prix unitaire : chaque donnée est dans sa colonne.`,target:`seen`},{say:`Touche **Charger**.`,sayPc:`Clique sur **Charger**.`,target:`dlg:charger`},{say:`Les ventes sont dans la feuille. Les nombres sont à droite : ce sont de vrais nombres. (Dans Excel, elles arrivent sur une **nouvelle feuille**, au nom du fichier.)`,target:`seen`}],end:`Avant de **charger**, vérifie toujours le **délimiteur** dans l’aperçu : chaque donnée doit être dans sa colonne.`};export{t as default};

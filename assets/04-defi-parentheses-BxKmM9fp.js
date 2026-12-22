@@ -1,0 +1,1 @@
+var e={id:`16-parentheses/04-defi-parentheses`,kind:`defi`,kicker:`DÉFI`,title:`Défi : calcul en deux temps`,generator:`priority`,help:!1,rows:6};export{e as default};

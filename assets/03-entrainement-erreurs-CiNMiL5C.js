@@ -1,0 +1,1 @@
+var e={id:`19-erreurs/03-entrainement-erreurs`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : réparer les erreurs`,generator:`repair`,help:!0,live:!0,rows:4};export{e as default};

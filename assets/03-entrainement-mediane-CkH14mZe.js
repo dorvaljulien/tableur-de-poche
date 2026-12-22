@@ -1,0 +1,1 @@
+var e={id:`21-mediane/03-entrainement-mediane`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : moyenne et médiane`,generator:`total`,stats:[`MOYENNE`,`MEDIANE`],texts:`median`,help:!0,live:!0,rows:5,cols:2};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`09-nettoyer/03-entrainement-nettoyer`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : nettoyer un tableau`,generator:`clean`,help:!0,live:!0,rows:6,groups:1};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`46-sparkline/03-entrainement-sparkline`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : des mini-graphiques`,generator:`spark`,help:!0,live:!0,rows:5};export{e as default};

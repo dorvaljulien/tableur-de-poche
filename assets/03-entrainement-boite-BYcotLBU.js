@@ -1,0 +1,1 @@
+var e={id:`45-boite-a-moustaches/03-entrainement-boite`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : la boîte à moustaches`,generator:`box`,help:!0,live:!0,values:7};export{e as default};

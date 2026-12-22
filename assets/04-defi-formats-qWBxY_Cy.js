@@ -1,0 +1,1 @@
+var e={id:`07-formats/04-defi-formats`,kind:`defi`,kicker:`DÉFI`,title:`Défi : présenter un tableau`,generator:`formats`,help:!1,rows:8,kinds:[`euro`,`pct`,`dec1`]};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`39-donnees-ouvertes/03-entrainement-donnees`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : trouve les bonnes données`,generator:`opendata`,help:!0,live:!0};export{e as default};

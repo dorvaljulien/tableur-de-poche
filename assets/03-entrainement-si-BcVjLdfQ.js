@@ -1,0 +1,1 @@
+var e={id:`08-si/03-entrainement-si`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : la fonction SI`,generator:`si`,help:!0,live:!0,rows:4};export{e as default};

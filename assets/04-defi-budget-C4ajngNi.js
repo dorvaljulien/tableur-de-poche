@@ -1,0 +1,1 @@
+var e={id:`31-budget/04-defi-budget`,kind:`defi`,kicker:`GRAND DÉFI`,title:`Grand défi\xA0: le budget complet`,generator:`budget`,help:!1,rows:6,perPerson:!0,minutes:8};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`14-graphiques/03-entrainement-graphique`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : insérer un graphique`,generator:`chart`,help:!0,live:!0,rows:5,quiz:!0};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`14-graphiques/04-defi-graphique`,kind:`defi`,kicker:`DÉFI`,title:`Défi : choisir et insérer un graphique`,generator:`chart`,help:!1,rows:6};export{e as default};

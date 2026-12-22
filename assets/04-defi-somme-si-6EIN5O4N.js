@@ -1,0 +1,1 @@
+var e={id:`24-somme-si/04-defi-somme-si`,kind:`defi`,kicker:`DÉFI`,title:`Défi\xA0: un total par catégorie`,generator:`sumif`,help:!1,recap:!0,rows:9};export{e as default};

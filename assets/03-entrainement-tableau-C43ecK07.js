@@ -1,0 +1,1 @@
+var e={id:`12-tableau/03-entrainement-tableau`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement\xA0: un tableau qui travaille`,generator:`tableau`,help:!0,live:!0,rows:5,row:!0};export{e as default};

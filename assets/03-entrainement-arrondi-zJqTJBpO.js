@@ -1,0 +1,1 @@
+var e={id:`22-arrondi/03-entrainement-arrondi`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : arrondir au centime`,generator:`round`,help:!0,live:!0,rows:5,total:!0,reading:!0};export{e as default};

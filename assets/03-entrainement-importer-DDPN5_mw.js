@@ -1,0 +1,1 @@
+var e={id:`10-import-csv/03-entrainement-importer`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : importer un CSV`,generator:`import`,help:!0,live:!0,rows:6,files:2};export{e as default};

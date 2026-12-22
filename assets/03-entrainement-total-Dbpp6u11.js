@@ -1,0 +1,1 @@
+var e={id:`05-somme/03-entrainement-total`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : la ligne Total`,generator:`total`,fn:`SOMME`,help:!0,live:!0,rows:5,cols:2};export{e as default};

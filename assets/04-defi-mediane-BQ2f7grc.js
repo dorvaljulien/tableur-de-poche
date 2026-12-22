@@ -1,0 +1,1 @@
+var e={id:`21-mediane/04-defi-mediane`,kind:`defi`,kicker:`DÉFI`,title:`Défi : les statistiques d’une série`,generator:`total`,stats:[`MIN`,`MAX`,`MOYENNE`,`MEDIANE`],texts:`median`,help:!1,rows:7,cols:2};export{e as default};

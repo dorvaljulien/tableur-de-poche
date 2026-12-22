@@ -1,0 +1,1 @@
+var e={id:`24-somme-si/03-entrainement-somme-si`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement\xA0: SOMME.SI et MOYENNE.SI`,generator:`sumif`,help:!0,live:!0,rows:8};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`08-si/04-defi-si`,kind:`defi`,kicker:`DÉFI`,title:`Défi : deux réponses possibles`,generator:`si`,help:!1,rows:6};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`19-erreurs/04-defi-erreurs`,kind:`defi`,kicker:`DÉFI`,title:`Défi : la feuille en erreur`,generator:`repair`,help:!1,rows:6};export{e as default};

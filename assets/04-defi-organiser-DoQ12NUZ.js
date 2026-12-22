@@ -1,0 +1,1 @@
+var e={id:`38-organiser/04-defi-organiser`,kind:`defi`,kicker:`DÉFI`,title:`Défi : rends ce tableau utilisable`,generator:`organise`,help:!1};export{e as default};

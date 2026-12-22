@@ -1,0 +1,1 @@
+var e={id:`32-facture/03-entrainement-facture`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement\xA0: la facture, étape par étape`,generator:`facture`,help:!0,live:!0,rows:3,minutes:8};export{e as default};

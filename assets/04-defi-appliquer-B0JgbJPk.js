@@ -1,0 +1,1 @@
+var e={id:`18-appliquer-pourcentage/04-defi-appliquer`,kind:`defi`,kicker:`DÉFI`,title:`Défi : remise, TVA ou hausse`,generator:`apply`,help:!1,quiz:!0,rows:5};export{e as default};

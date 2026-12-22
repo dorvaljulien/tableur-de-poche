@@ -1,0 +1,1 @@
+var e={id:`28-dates/03-entrainement-dates`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : durées et échéances`,generator:`dates`,help:!0,live:!0,rows:3,traps:1};export{e as default};

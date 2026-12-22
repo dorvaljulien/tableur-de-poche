@@ -1,0 +1,1 @@
+var e={id:`48-graphique-tcd/03-entrainement-graphique-tcd`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : un graphique croisé dynamique`,generator:`pivotchart`,help:!0,live:!0};export{e as default};

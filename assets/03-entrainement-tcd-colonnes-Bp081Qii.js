@@ -1,0 +1,1 @@
+var e={id:`51-tcd-colonnes/03-entrainement-tcd-colonnes`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : croiser deux critères`,generator:`pivot`,help:!0,live:!0,rows:24,asks:[`cross`]};export{e as default};

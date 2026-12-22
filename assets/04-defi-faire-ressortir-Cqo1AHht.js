@@ -1,0 +1,1 @@
+var e={id:`44-faire-ressortir/04-defi-faire-ressortir`,kind:`defi`,kicker:`DÉFI`,title:`Défi\xA0: faire ressortir l’important`,generator:`condfmt`,help:!1,rows:14};export{e as default};

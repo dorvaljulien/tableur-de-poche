@@ -1,0 +1,1 @@
+var e={id:`05-somme/04-defi-total`,kind:`defi`,kicker:`DÉFI`,title:`Défi : les totaux`,generator:`total`,fn:`SOMME`,help:!1,rows:6,cols:3};export{e as default};

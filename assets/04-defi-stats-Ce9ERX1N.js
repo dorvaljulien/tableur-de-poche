@@ -1,0 +1,1 @@
+var e={id:`20-moyenne-min-max/04-defi-stats`,kind:`defi`,kicker:`DÉFI`,title:`Défi : moyenne, minimum, maximum`,generator:`total`,stats:[`MOYENNE`,`MIN`,`MAX`],help:!1,rows:5,cols:3};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`03-formule/03-entrainement-colonne`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : une formule par ligne`,generator:`column`,mode:`formula`,help:!0,live:!0,rows:3};export{e as default};

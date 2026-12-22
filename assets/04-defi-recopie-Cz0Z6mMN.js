@@ -1,0 +1,1 @@
+var e={id:`04-recopie/04-defi-recopie`,kind:`defi`,kicker:`DÉFI`,title:`Défi : tout le tableau d’un coup`,generator:`column`,mode:`fill`,help:!1,quiz:!0,rows:12};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`23-nb-si/03-entrainement-nb-si`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : la fonction NB.SI`,generator:`countif`,help:!0,live:!0,rows:8,cats:1};export{e as default};

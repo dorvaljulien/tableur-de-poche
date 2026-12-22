@@ -1,0 +1,1 @@
+var e={id:`04-recopie/03-entrainement-recopie`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : une formule, puis la recopie`,generator:`column`,mode:`fill`,help:!0,live:!0,rows:8};export{e as default};

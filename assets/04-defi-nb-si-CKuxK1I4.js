@@ -1,0 +1,1 @@
+var e={id:`23-nb-si/04-defi-nb-si`,kind:`defi`,kicker:`DÉFI`,title:`Défi : compter selon un critère`,generator:`countif`,help:!1,rows:10,cats:2};export{e as default};

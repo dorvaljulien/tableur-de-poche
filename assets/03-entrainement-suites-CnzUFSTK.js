@@ -1,0 +1,1 @@
+var e={id:`49-suites/03-entrainement-suites`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : deux suites et un seuil`,generator:`suites`,help:!0,live:!0,ranks:6};export{e as default};

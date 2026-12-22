@@ -1,0 +1,1 @@
+var e={id:`17-part-pourcentage/03-entrainement-part`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : la part en %`,generator:`share`,help:!0,live:!0,rows:4};export{e as default};

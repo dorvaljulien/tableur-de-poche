@@ -1,0 +1,1 @@
+var e={id:`40-separer/03-entrainement-separer`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement\xA0: une colonne par information`,generator:`convert`,help:!0,live:!0,rows:5,signs:[`;`,`,`]};export{e as default};

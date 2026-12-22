@@ -1,0 +1,1 @@
+var e={id:`45-boite-a-moustaches/04-defi-boite`,kind:`defi`,kicker:`DÉFI`,title:`Défi : comparer avec des boîtes à moustaches`,generator:`box`,help:!1,values:11};export{e as default};

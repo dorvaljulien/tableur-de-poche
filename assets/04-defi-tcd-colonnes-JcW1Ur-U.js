@@ -1,0 +1,1 @@
+var e={id:`51-tcd-colonnes/04-defi-tcd-colonnes`,kind:`defi`,kicker:`DÉFI`,title:`Défi : croiser deux critères`,generator:`pivot`,help:!1,rows:30,asks:[`cross`]};export{e as default};

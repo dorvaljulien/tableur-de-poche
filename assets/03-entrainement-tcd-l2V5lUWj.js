@@ -1,0 +1,1 @@
+var e={id:`13-tcd/03-entrainement-tcd`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : un tableau croisé dynamique`,generator:`pivot`,help:!0,live:!0,rows:22,asks:[`sum`]};export{e as default};

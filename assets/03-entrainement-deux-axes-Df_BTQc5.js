@@ -1,0 +1,1 @@
+var e={id:`35-deux-axes/03-entrainement-deux-axes`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : un graphique à deux axes`,generator:`combo`,help:!0,live:!0,rows:6};export{e as default};

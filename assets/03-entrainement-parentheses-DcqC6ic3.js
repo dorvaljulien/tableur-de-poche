@@ -1,0 +1,1 @@
+var e={id:`16-parentheses/03-entrainement-parentheses`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : les parenthèses`,generator:`priority`,help:!0,live:!0,rows:4};export{e as default};

@@ -1,0 +1,1 @@
+var e={id:`30-tcd-reglages/03-entrainement-tcd-reglages`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : choisir le calcul du tableau croisé`,generator:`pivot`,help:!0,live:!0,rows:20,asks:[`avg`,`max`,`count`,`pct`]};export{e as default};

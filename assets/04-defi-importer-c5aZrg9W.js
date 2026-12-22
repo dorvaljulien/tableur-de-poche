@@ -1,0 +1,1 @@
+var e={id:`10-import-csv/04-defi-importer`,kind:`defi`,kicker:`DÉFI`,title:`Défi : importer un CSV`,generator:`import`,help:!1,rows:8,files:3};export{e as default};

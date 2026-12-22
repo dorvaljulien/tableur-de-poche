@@ -1,0 +1,1 @@
+var e={id:`47-carte/03-entrainement-carte`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement\xA0: colorier les régions`,generator:`map`,help:!0,live:!0,quiz:!0};export{e as default};

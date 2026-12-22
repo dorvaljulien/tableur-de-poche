@@ -1,0 +1,1 @@
+var e={id:`30-tcd-reglages/04-defi-tcd-reglages`,kind:`defi`,kicker:`DÉFI`,title:`Défi : le bon calcul dans un tableau croisé`,generator:`pivot`,help:!1,rows:26,asks:[`avg`,`max`,`pct`]};export{e as default};

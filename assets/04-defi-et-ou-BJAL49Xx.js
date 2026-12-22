@@ -1,0 +1,1 @@
+var e={id:`26-et-ou/04-defi-et-ou`,kind:`defi`,kicker:`DÉFI`,title:`Défi\xA0: les deux, ou une seule\xA0?`,generator:`andor`,help:!1,rows:6};export{e as default};

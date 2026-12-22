@@ -1,0 +1,1 @@
+var e={id:`42-nb-si-ens/04-defi-nb-si-ens`,kind:`defi`,kicker:`DÉFI`,title:`Défi\xA0: deux critères à la fois`,generator:`countifs`,help:!1,rows:9};export{e as default};

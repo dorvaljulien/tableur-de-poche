@@ -1,0 +1,1 @@
+var e={id:`39-donnees-ouvertes/04-defi-donnees`,kind:`defi`,kicker:`DÉFI`,title:`Défi : une question, une source`,generator:`opendata`,help:!1};export{e as default};

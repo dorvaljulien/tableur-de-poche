@@ -1,0 +1,1 @@
+var e={id:`03-formule/04-defi-colonne`,kind:`defi`,kicker:`DÉFI`,title:`Défi : à toi de trouver le calcul`,generator:`column`,mode:`formula`,help:!1,quiz:!0,rows:4};export{e as default};

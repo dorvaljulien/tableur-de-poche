@@ -1,0 +1,1 @@
+var e={id:`37-nb-nbval/04-defi-compter`,kind:`defi`,kicker:`DÉFI`,title:`Défi : compter`,generator:`count`,help:!1,rows:7,cols:3};export{e as default};

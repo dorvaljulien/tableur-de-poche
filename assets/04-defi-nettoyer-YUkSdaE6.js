@@ -1,0 +1,1 @@
+var e={id:`09-nettoyer/04-defi-nettoyer`,kind:`defi`,kicker:`DÉFI`,title:`Défi : nettoyer un tableau`,generator:`clean`,help:!1,rows:8,groups:2};export{e as default};

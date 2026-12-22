@@ -1,0 +1,1 @@
+var e={id:`50-references-mixtes/04-defi-references-mixtes`,kind:`defi`,kicker:`DÉFI`,title:`Défi : une formule pour tout le tableau`,generator:`mixed`,help:!1,rows:6,cols:3};export{e as default};

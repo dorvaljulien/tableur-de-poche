@@ -1,0 +1,1 @@
+var e={id:`01-se-reperer/03-entrainement-reperer`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : trouve la bonne cellule`,generator:`locate`,help:!0,live:!0,ask:[`column`,`row`,`address`,`content`,`name`,`bar`,`range`,`data`]};export{e as default};

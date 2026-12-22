@@ -1,0 +1,1 @@
+var e={id:`07-formats/03-entrainement-formats`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : €, % et décimales`,generator:`formats`,help:!0,live:!0,rows:6,kinds:[`euro`,`pct`,`dec1`]};export{e as default};

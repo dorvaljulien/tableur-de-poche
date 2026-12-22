@@ -1,0 +1,1 @@
+var e={id:`43-classes/04-defi-classes`,kind:`defi`,kicker:`DÉFI`,title:`Défi : regrouper en classes`,generator:`classes`,help:!1,values:25,classes:5};export{e as default};
