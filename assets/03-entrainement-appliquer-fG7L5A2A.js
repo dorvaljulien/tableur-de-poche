@@ -1,1 +1,0 @@
-var e={id:`18-appliquer-pourcentage/03-entrainement-appliquer`,kind:`entrainement`,kicker:`ENTRAÎNEMENT`,title:`Entraînement : appliquer un %`,generator:`apply`,help:!0,live:!0,rows:3};export{e as default};

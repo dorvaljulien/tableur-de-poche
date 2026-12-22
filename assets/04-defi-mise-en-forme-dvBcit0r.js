@@ -1,0 +1,1 @@
+var e={id:`27-mise-en-forme/04-defi-mise-en-forme`,kind:`defi`,kicker:`DÉFI`,title:`Défi : réparer un tableau`,generator:`layout`,help:!1,rows:7,messy:!0,want:[`borders`,`bold`,`center`,`fill`]};export{e as default};
